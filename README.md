@@ -191,7 +191,7 @@ Results are reported at the end with a pass/fail count. The VCD dump (`axi_lite_
 
 ```
 .
-├── design.sv               # AXI4-Lite Slave RTL (synthesizable)
+├── design.v               # AXI4-Lite Slave RTL (synthesizable)
 ├── testbench.sv            # SystemVerilog testbench
 ├── axi_lite_slave_tb.vcd   # Simulation waveform dump
 └── Waveform.jpg            # Waveform screenshot
@@ -205,20 +205,20 @@ The design was simulated using EDA Playground. To run locally with any standard 
 
 **Icarus Verilog (iverilog):**
 ```bash
-iverilog -g2012 -o sim.out design.sv testbench.sv
+iverilog -g2012 -o sim.out design.v testbench.sv
 vvp sim.out
 gtkwave axi_lite_slave_tb.vcd
 ```
 
 **Questa / ModelSim:**
 ```bash
-vlog design.sv testbench.sv
+vlog design.v testbench.sv
 vsim -c axi_lite_slave_tb -do "run -all; quit"
 ```
 
 **Xcelium:**
 ```bash
-xrun design.sv testbench.sv -timescale 1ns/1ps
+xrun design.v testbench.sv -timescale 1ns/1ps
 ```
 
 ---

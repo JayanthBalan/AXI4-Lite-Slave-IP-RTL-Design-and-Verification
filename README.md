@@ -1,6 +1,6 @@
 # AXI4-Lite Slave – RTL Design
 
-A synthesizable AXI4-Lite slave peripheral written in SystemVerilog. It exposes four 32-bit memory-mapped registers and handles both simultaneous and pipelined address/data write scenarios, byte-lane strobes, and response signalling on both channels.
+A synthesizable AXI4-Lite slave peripheral written in SystemVerilog. It exposes four 32-bit memory-mapped registers and handles simultaneous address/data write scenarios, byte-lane strobes, and response signalling on both channels.
 
 ---
 
